@@ -9,7 +9,8 @@ namespace BankingApp.Domain.Enums
         Deposit = 1,
         Withdrawal = 2,
         Transfer = 3,
-        Balance = 4
+        Balance = 4,
+        CustomerStatement = 5,
     }
 
     public enum AccountType

@@ -10,7 +10,6 @@ namespace BankingApp.Application.Strategies
     public class BalanceStrategy : ITransactionStrategy
     {
         private readonly IAccountRepository _accountRepository;
-
         public TransactionType Type => TransactionType.Balance;
 
         public BalanceStrategy(IAccountRepository accountRepository)
